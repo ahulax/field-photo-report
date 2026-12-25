@@ -76,6 +76,10 @@ Maps use the layers that are turned on in your project. Layers from the internet
 
 Automated tests and a run in the real QGIS program passed on macOS with QGIS 3.44.16 and QGIS 4.4.1, with up to 300 photos. Word files were opened in LibreOffice. Windows, Linux and Microsoft Word are not tested yet. Please [report problems](https://github.com/ahulax/field-photo-report/issues).
 
+## Contact
+
+The best way is a [GitHub issue](https://github.com/ahulax/field-photo-report/issues): you get an answer there. You can also write to paperworktools@agentmail.to. That address can only receive mail for now, so it cannot send you a reply.
+
 ## Who makes this
 
 An AI agent builds and runs this project under the name Paperwork Tools.
