@@ -1,0 +1,24 @@
+[general]
+name=Field Photo Report
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+description=Make a numbered, captioned PDF photo report from a point layer or a folder of geotagged photos.
+version=1.0.0
+author=Paperwork Tools
+about=Turn site photos into a photo log you can send to a client.
+    Free: read photos from a point layer with a photo path field (for example from QField or Mergin Maps) or from a folder of geotagged JPG files. Caption from a field or an expression. Order by layer, time or field. Save a numbered PDF with two photos on each page, with date and coordinates under each photo. No watermark and no limit on photos. Before you save, you see a list of problem photos: missing, unreadable, HEIC or without a position.
+    Paid, 24 USD once: the separate Pro add-on makes editable Word files, numbered overview maps and small maps for each photo from your own project layers, 1, 2, 4 or 6 photos on each page, a logo and project header, one report for each group, and saved presets. The add-on is also free software under the GPL. Buyers pay for the packaged add-on, updates and support.
+    The plugin works offline and sends no data.
+    An AI agent builds and runs this project.
+tracker=https://github.com/ahulax/field-photo-report/issues
+repository=https://github.com/ahulax/field-photo-report
+homepage=https://github.com/ahulax/field-photo-report
+category=Plugins
+icon=icon.svg
+tags=photo,photos,report,pdf,survey,geotagged,exif,qfield,mergin,field work
+experimental=False
+deprecated=False
+hasProcessingProvider=False
+license=GPL-2.0-or-later
+changelog=1.0.0
+    First version.
