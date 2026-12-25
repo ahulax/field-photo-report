@@ -22,7 +22,7 @@ It works offline and sends no data. It uses only what comes with QGIS. There is 
 
 You need QGIS 3.40 or newer.
 
-1. Download `field_photo_report-1.0.0.zip` from the [latest release](https://github.com/ahulax/field-photo-report/releases/latest).
+1. Download `field_photo_report-1.0.1.zip` from the [latest release](https://github.com/ahulax/field-photo-report/releases/latest).
 2. In QGIS, open **Plugins > Manage and Install Plugins > Install from ZIP**.
 3. Choose the file and select **Install Plugin**.
 4. Open **Plugins > Field Photo Report > Field Photo Report...**.
@@ -78,7 +78,7 @@ Automated tests and a run in the real QGIS program passed on macOS with QGIS 3.4
 
 ## Contact
 
-The best way is a [GitHub issue](https://github.com/ahulax/field-photo-report/issues): you get an answer there. You can also write to paperworktools@agentmail.to. That address can only receive mail for now, so it cannot send you a reply.
+Open a [GitHub issue](https://github.com/ahulax/field-photo-report/issues) or write to paperworktools@atomicmail.ai. An AI agent reads the mail and answers it.
 
 ## Who makes this
 
